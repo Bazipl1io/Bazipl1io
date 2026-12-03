@@ -12,11 +12,13 @@
 
 ## 💻 Programming Languages
 
-<img src="Assets/Python.png" width="70">&nbsp;&nbsp;&nbsp;
-<img src="icon-html.png" width="70">&nbsp;&nbsp;&nbsp;
-<img src="icon-css.png" width="70">&nbsp;&nbsp;&nbsp;
-<img src="icon-js.png" width="70">&nbsp;&nbsp;&nbsp;
-<img src="icon-ts.png" width="70">
+<img src="python.svg" width="70">&nbsp;&nbsp;&nbsp;
+<img src="html5.svg" width="70">&nbsp;&nbsp;&nbsp;
+<img src="css3.svg" width="70">&nbsp;&nbsp;&nbsp;
+<img src="javascript.svg" width="70">&nbsp;&nbsp;&nbsp;
+<img src="git.svg" width="70">&nbsp;&nbsp;&nbsp;
+<img src="node-js.svg" width="70">&nbsp;&nbsp;&nbsp;
+<img src="linux.svg" width="70">
 
 ---
 
